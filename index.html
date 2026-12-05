@@ -1,1 +1,269 @@
-<h1>Hello World Wide Web!</h1>
+<!DOCTYPE html>
+<html lang="en-CA">
+  <head>
+    <meta charset="UTF-8">
+    <title>Competitive Swimming - Personal Website</title>
+    <style>
+      /* Reset spacing & set fonts */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        color: #334155;
+        line-height: 1.6;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: Georgia, serif;
+        color: #0b1f3a;
+        margin-bottom: 16px;
+      }
+
+      p {
+        margin-bottom: 14px;
+      }
+
+      /* Full-width alternating section backgrounds */
+      .section-white {
+        background-color: #ffffff;
+        padding: 60px 0;
+      }
+
+      .section-gray {
+        background-color: #f4f7fa;
+        padding: 60px 0;
+      }
+
+      /* Required 4 link states */
+      a:link {
+        color: #0284c7;
+        text-decoration: none;
+      }
+
+      a:visited {
+        color: #0369a1;
+      }
+
+      a:hover {
+        color: #38bdf8;
+        text-decoration: underline;
+      }
+
+      a:active {
+        color: #f59e0b;
+      }
+
+      /* Centers all content at 1200px wide */
+      .container {
+        width: 1200px;
+        margin: 0 auto;
+      }
+
+      /* Splits sections into 3 equal columns matching your Figma grid */
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+
+      /* Lets the Hero text span across Columns 1 and 2 */
+      .span-2 {
+        grid-column: span 2;
+      }
+
+      /* Keeps images from overflowing their grid column */
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin-bottom: 12px;
+        background-color: #e2e8f0;
+      }
+
+      /* Top Navigation Bar */
+      nav {
+        background-color: #0b1f3a;
+        padding: 18px 0;
+      }
+
+      .nav-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .site-title {
+        color: #ffffff;
+        font-weight: bold;
+      }
+
+      .nav-links {
+        list-style: none;
+        display: flex;
+        gap: 24px;
+      }
+
+      nav a:link,
+      nav a:visited {
+        color: #ffffff;
+      }
+
+      nav a:hover {
+        color: #38bdf8;
+      }
+
+      /* Cards */
+      .card {
+        background-color: #ffffff;
+        border: 1px solid #cbd5e1;
+        padding: 20px;
+      }
+
+      /* Data Table */
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: #ffffff;
+      }
+
+      th,
+      td {
+        border: 1px solid #cbd5e1;
+        padding: 12px 16px;
+        text-align: left;
+      }
+
+      th {
+        background-color: #0b1f3a;
+        color: #ffffff;
+      }
+
+      /* Footer */
+      footer {
+        background-color: #0b1f3a;
+        color: #ffffff;
+        padding: 24px 0;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Navigation Bar -->
+    <nav>
+      <div class="container nav-bar">
+        <div class="site-title">Charlotte Wong</div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#strokes">Strokes</a></li>
+          <li><a href="#times">Personal Bests</a></li>
+          <li><a href="#gear">Gear &amp; Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Section 1: Hero -->
+    <section id="home" class="section-white">
+      <div class="container grid-3">
+        <div class="span-2">
+          <h1>Life in the Fast Lane: Competitive Swimming</h1>
+          <p><strong>Welcome to my swimming hub.</strong> Write a short paragraph introducing yourself and your background in competitive swimming.</p>
+          <p>Add a second paragraph about your favorite races, <i>training routine</i>, or goals in the pool.</p>
+        </div>
+        <div>
+          <img src="images/hero-swim.jpg" width="384" height="420" alt="Swimmer standing on the pool deck">
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 3-Column Stroke Cards -->
+    <section id="strokes" class="section-gray">
+      <div class="container">
+        <h2>Primary Strokes &amp; Events</h2>
+        <div class="grid-3">
+          <div class="card">
+            <img src="images/freestyle.jpg" width="340" height="220" alt="Freestyle race">
+            <h3>50m &amp; 100m Freestyle</h3>
+            <p>Short description of your freestyle events and strategy.</p>
+          </div>
+          <div class="card">
+            <img src="images/butterfly.jpg" width="340" height="220" alt="Butterfly race">
+            <h3>100m Butterfly</h3>
+            <p>Short description of your butterfly technique and pacing.</p>
+          </div>
+          <div class="card">
+            <img src="images/im.jpg" width="340" height="220" alt="Individual medley turn">
+            <h3>200m Individual Medley</h3>
+            <p>Short description of transitioning across all four strokes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Personal Bests Table -->
+    <section id="times" class="section-white">
+      <div class="container">
+        <h2>Personal Bests</h2>
+        <table>
+          <tr>
+            <th>Event</th>
+            <th>Course</th>
+            <th>Personal Best</th>
+            <th>Meet &amp; Date</th>
+            <th>Goal</th>
+          </tr>
+          <tr>
+            <td>50m Freestyle</td>
+            <td>SCM</td>
+            <td>0:27.45</td>
+            <td>Winter Champs (Feb 2026)</td>
+            <td>0:26.90</td>
+          </tr>
+          <tr>
+            <td>100m Butterfly</td>
+            <td>LCM</td>
+            <td>1:07.12</td>
+            <td>Summer Provincials (Jul 2026)</td>
+            <td>1:05.80</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 4: Gear, External Link & uWaterloo Email -->
+    <section id="gear" class="section-gray">
+      <div class="container">
+        <h2>Swim Bag &amp; Resources</h2>
+        <div class="grid-3">
+          <div class="card">
+            <img src="images/gear-goggles.jpg" width="340" height="220" alt="Racing goggles and cap">
+            <h3>Race Day Gear</h3>
+            <p>Notes on your favorite racing goggles, cap, and suit.</p>
+          </div>
+          <div class="card">
+            <h3>Training Resources</h3>
+            <p>View national rankings at <a href="https://www.swimming.ca/" target="_blank">Swimming Canada</a>.</p>
+          </div>
+          <div class="card">
+            <h3>Get in Touch</h3>
+            <p>Email me at <a href="mailto:c94wong@uwaterloo.ca">c94wong@uwaterloo.ca</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2026 Charlotte Wong &bull; GBDA 228</p>
+      </div>
+    </footer>
+
+  </body>
+</html>
