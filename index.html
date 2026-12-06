@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 
   <!--
-  AI Assistance Note: HTML/CSS layout, typography styling, and 1200px 3-column CSS Grid
+  AI Assistance Note: HTML/CSS layout, typography styling, and 1200px CSS Grid
   generated with assistance from Gemini. Personal copy, swim data, and photography
   customized and curated by Charlotte Wong.
   -->
@@ -30,7 +30,7 @@
     body {
       font-family: 'Inter', Arial, Helvetica, sans-serif;
       color: #334155;
-      line-height: 1.65;
+      line-height: 1.55;
       background-color: #ffffff;
     }
 
@@ -40,43 +40,46 @@
     }
 
     h1 {
-      font-size: 2.75rem;
+      font-size: 2.35rem;
       line-height: 1.2;
-      margin-bottom: 20px;
+      margin-bottom: 14px;
     }
 
     h2 {
-      font-size: 2rem;
-      margin-bottom: 28px;
-      padding-bottom: 10px;
+      font-size: 1.75rem;
+      margin-bottom: 22px;
+      padding-bottom: 8px;
       border-bottom: 3px solid #0284c7;
       display: inline-block;
     }
 
     h3 {
-      font-size: 1.3rem;
-      margin-bottom: 10px;
+      font-size: 1.15rem;
+      margin-bottom: 6px;
     }
 
     p {
-      margin-bottom: 16px;
+      margin-bottom: 12px;
+      font-size: 0.95rem;
     }
 
-    /* 2. Centered 1200px Container */
+    /* 2. Centered 1200px Container (Locks all sections to the exact same left/right edges) */
     .container {
       width: 1200px;
       margin: 0 auto;
     }
 
-    /* 3. Alternating Full-Width Sections */
+    /* 3. Compact Alternating Full-Width Sections (Prevents background overflow) */
     .section-white {
       background-color: #ffffff;
-      padding: 72px 0;
+      padding: 48px 0;
+      overflow: hidden;
     }
 
     .section-gray {
       background-color: #f4f7fa;
-      padding: 72px 0;
+      padding: 48px 0;
+      overflow: hidden;
     }
 
     /* 4. Required Link States (:link, :visited, :hover, :active) */
@@ -101,7 +104,7 @@
     /* 5. Top Navigation Bar */
     nav {
       background-color: #0b1f3a;
-      padding: 20px 0;
+      padding: 16px 0;
       border-bottom: 3px solid #0284c7;
     }
 
@@ -114,7 +117,7 @@
     .site-title {
       color: #ffffff;
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: 1.4rem;
+      font-size: 1.35rem;
       font-weight: 700;
       letter-spacing: 0.5px;
     }
@@ -122,7 +125,7 @@
     .nav-links {
       list-style: none;
       display: flex;
-      gap: 32px;
+      gap: 28px;
       font-weight: 600;
     }
 
@@ -135,50 +138,72 @@
       color: #38bdf8;
     }
 
-    /* 6. Strict 3-Column CSS Grid (Aligned to 1200px Figma Grid) */
-    .grid-3 {
+    /* 6. Aligned CSS Grids (Span the exact 1200px container width) */
+    .grid-hero {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      align-items: start;
+      grid-template-columns: 2fr 1fr;
+      gap: 32px;
+      align-items: center;
     }
 
-    .span-2 {
-      grid-column: span 2;
-      padding-right: 24px;
+    /* 2x2 Grid for both The Four Strokes and Swim Bag Essentials */
+    .grid-2x2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
     }
 
-    /* 7. Cards & Images */
+    /* 7. Compact Horizontal Cards & Controlled Image Heights */
     .card {
       background-color: #ffffff;
       border: 1px solid #cbd5e1;
       border-radius: 8px;
-      padding: 20px;
-      box-shadow: 0 4px 12px rgba(11, 31, 58, 0.06);
+      padding: 16px;
+      box-shadow: 0 3px 10px rgba(11, 31, 58, 0.05);
+      display: flex;
+      gap: 16px;
+      align-items: center;
     }
 
-    img {
-      display: block;
-      width: 100%;
-      height: auto;
+    .card img {
+      width: 165px;
+      height: 120px;
+      object-fit: cover;
+      flex-shrink: 0;
       border-radius: 6px;
-      margin-bottom: 16px;
+      margin-bottom: 0;
       background-color: #e2e8f0;
     }
 
-    /* 8. Personal Bests Table */
+    .card-text p {
+      margin-bottom: 0;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .grid-hero img {
+      display: block;
+      width: 100%;
+      height: 290px;
+      object-fit: cover;
+      border-radius: 8px;
+      background-color: #e2e8f0;
+    }
+
+    /* 8. Compact Personal Bests Table */
     table {
       width: 100%;
       border-collapse: collapse;
       background-color: #ffffff;
       border-radius: 8px;
       overflow: hidden;
-      box-shadow: 0 4px 12px rgba(11, 31, 58, 0.06);
+      box-shadow: 0 3px 10px rgba(11, 31, 58, 0.05);
+      font-size: 0.92rem;
     }
 
     th, td {
       border: 1px solid #cbd5e1;
-      padding: 16px 18px;
+      padding: 10px 14px;
       text-align: left;
     }
 
@@ -193,18 +218,25 @@
       background-color: #f8fafc;
     }
 
-    /* 9. Footer */
+    /* 9. Footer (Clear separation below Section 4) */
     footer {
       background-color: #0b1f3a;
       color: #ffffff;
-      padding: 28px 0;
+      padding: 24px 0;
       text-align: center;
       font-size: 0.95rem;
+      border-top: 3px solid #0284c7;
+      clear: both;
+    }
+
+    footer p {
+      margin-bottom: 0;
     }
 
     footer a:link,
     footer a:visited {
       color: #38bdf8;
+      font-weight: 600;
     }
 
     footer a:hover {
@@ -230,44 +262,59 @@
 
   <!-- SECTION 1: Hero & Overview -->
   <section id="home" class="section-white">
-    <div class="container grid-3">
-      <div class="span-2">
+    <div class="container grid-hero">
+      <div>
         <h1>Life in the Fast Lane: Competitive Swimming</h1>
-        <p><strong>Welcome to my swimming hub.</strong> [EDIT LINE 199: Write 2-3 sentences introducing yourself, how long you have been swimming competitively, and what drew you to the sport.]</p>
-        <p>[EDIT LINE 200: Add a second paragraph sharing what you enjoy most about training—whether it is chasing a new <i>personal best</i>, the discipline of early morning practices, or the energy of championship swim meets.]</p>
+        <p><strong>Welcome to my swimming hub.</strong> [EDIT: Write 2-3 sentences introducing yourself, how long you have been swimming competitively, and what drew you to the sport.]</p>
+        <p>[EDIT: Add a second paragraph sharing what you enjoy most about training—whether it is chasing a new <i>personal best</i>, early morning practices, or championship meets.]</p>
       </div>
       <div>
-        <!-- IMAGE 1 OF 7: Upload your hero photo and update src/width/height on Line 206 -->
-        <img src="images/hero-swim.jpg" width="384" height="420" alt="Swimmer standing on the pool deck before a race">
+        <!-- IMAGE 1 OF 9 -->
+        <img src="images/hero-swim.jpg" width="380" height="290" alt="Swimmer standing on the pool deck before a race">
       </div>
     </div>
   </section>
 
-  <!-- SECTION 2: Primary Strokes & Events -->
+  <!-- SECTION 2: The Four Strokes (2x2 Grid) -->
   <section id="strokes" class="section-gray">
     <div class="container">
-      <h2>Primary Strokes &amp; Events</h2>
-      <div class="grid-3">
+      <h2>The Four Strokes</h2>
+      <div class="grid-2x2">
         
         <div class="card">
-          <!-- IMAGE 2 OF 7: Update src/width/height on Line 217 -->
-          <img src="images/freestyle.jpg" width="340" height="220" alt="Swimmer competing in the 100m freestyle">
-          <h3>50m &amp; 100m Freestyle</h3>
-          <p>[EDIT LINE 219: Describe your sprint freestyle approach—explosive starts, breath control, and maintaining high stroke turnover in the final 25 meters.]</p>
+          <!-- IMAGE 2 OF 9 -->
+          <img src="images/butterfly.jpg" width="165" height="120" alt="Swimmer mid-stroke during a butterfly race">
+          <div class="card-text">
+            <h3>Butterfly</h3>
+            <p>[EDIT: Describe your butterfly rhythm, underwater dolphin kicks off every wall, and pacing through the final meters.]</p>
+          </div>
         </div>
 
         <div class="card">
-          <!-- IMAGE 3 OF 7: Update src/width/height on Line 224 -->
-          <img src="images/butterfly.jpg" width="340" height="220" alt="Swimmer mid-stroke during a butterfly race">
-          <h3>100m Butterfly</h3>
-          <p>[EDIT LINE 226: Describe your butterfly rhythm, underwater dolphin kicks off every wall, and pacing the first 50 meters cleanly.]</p>
+          <!-- IMAGE 3 OF 9 -->
+          <img src="images/backstroke.jpg" width="165" height="120" alt="Swimmer pushing off the wall for backstroke">
+          <div class="card-text">
+            <h3>Backstroke</h3>
+            <p>[EDIT: Describe your backstroke start, steady tempo, and counting strokes into the flags for clean flip turns.]</p>
+          </div>
         </div>
 
         <div class="card">
-          <!-- IMAGE 4 OF 7: Update src/width/height on Line 231 -->
-          <img src="images/im.jpg" width="340" height="220" alt="Swimmer executing a flip turn during an individual medley">
-          <h3>200m Individual Medley</h3>
-          <p>[EDIT LINE 233: Describe how you balance all four strokes—butterfly, backstroke, breaststroke, and freestyle—in a single race.]</p>
+          <!-- IMAGE 4 OF 9 -->
+          <img src="images/breaststroke.jpg" width="165" height="120" alt="Swimmer gliding during a breaststroke pullout">
+          <div class="card-text">
+            <h3>Breaststroke</h3>
+            <p>[EDIT: Describe your underwater pullout timing, tight streamline glide, and explosive kick power.]</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <!-- IMAGE 5 OF 9 -->
+          <img src="images/freestyle.jpg" width="165" height="120" alt="Swimmer competing in the 100m freestyle">
+          <div class="card-text">
+            <h3>Freestyle</h3>
+            <p>[EDIT: Describe your sprint and distance freestyle approach—explosive starts, bilateral breathing, and strong finishes.]</p>
+          </div>
         </div>
 
       </div>
@@ -289,7 +336,6 @@
           </tr>
         </thead>
         <tbody>
-          <!-- EDIT LINES 252-279: Update rows with your own events, times, meets, and goals -->
           <tr>
             <td>50m Freestyle</td>
             <td>SCM</td>
@@ -305,11 +351,32 @@
             <td>0:58.50</td>
           </tr>
           <tr>
+            <td>50m Butterfly</td>
+            <td>SCM</td>
+            <td>0:29.60</td>
+            <td>Ontario Winter Champs (Feb 2026)</td>
+            <td>0:28.95</td>
+          </tr>
+          <tr>
             <td>100m Butterfly</td>
             <td>LCM</td>
             <td>1:07.12</td>
             <td>Summer Provincials (Jul 2026)</td>
             <td>1:05.80</td>
+          </tr>
+          <tr>
+            <td>100m Backstroke</td>
+            <td>SCM</td>
+            <td>1:08.35</td>
+            <td>Fall Classic Meet (Nov 2026)</td>
+            <td>1:06.90</td>
+          </tr>
+          <tr>
+            <td>100m Breaststroke</td>
+            <td>SCM</td>
+            <td>1:18.20</td>
+            <td>Regional Invitational (Jan 2026)</td>
+            <td>1:16.50</td>
           </tr>
           <tr>
             <td>200m Individual Medley</td>
@@ -318,36 +385,58 @@
             <td>Fall Classic Meet (Nov 2026)</td>
             <td>2:25.00</td>
           </tr>
+          <tr>
+            <td>400m Freestyle</td>
+            <td>LCM</td>
+            <td>4:46.15</td>
+            <td>Summer Provincials (Jul 2026)</td>
+            <td>4:40.00</td>
+          </tr>
         </tbody>
       </table>
     </div>
   </section>
 
-  <!-- SECTION 4: Swim Bag Essentials -->
+  <!-- SECTION 4: Swim Bag Essentials (Compact 2x2 Grid) -->
   <section id="gear" class="section-gray">
     <div class="container">
       <h2>Swim Bag Essentials</h2>
-      <div class="grid-3">
+      <div class="grid-2x2">
         
         <div class="card">
-          <!-- IMAGE 5 OF 7: Update src/width/height on Line 290 -->
-          <img src="images/gear-goggles.jpg" width="340" height="220" alt="Mirrored racing goggles and silicone swim cap">
-          <h3>Racing Goggles &amp; Cap</h3>
-          <p>[EDIT LINE 292: Write 2 sentences about your go-to racing goggles and silicone swim cap for race day.]</p>
+          <!-- IMAGE 6 OF 9 -->
+          <img src="images/gear-goggles.jpg" width="165" height="120" alt="Mirrored racing goggles and silicone swim cap">
+          <div class="card-text">
+            <h3>Goggles &amp; Swim Cap</h3>
+            <p>[EDIT: Write 2 sentences about your go-to low-profile racing goggles and silicone cap for zero drag off the blocks.]</p>
+          </div>
         </div>
 
         <div class="card">
-          <!-- IMAGE 6 OF 7: Update src/width/height on Line 297 -->
-          <img src="images/gear-suit.jpg" width="340" height="220" alt="Competition tech suit laid out before a swim meet">
-          <h3>Competition Tech Suit</h3>
-          <p>[EDIT LINE 299: Write 2 sentences about your championship tech suit and why you save it for major meets.]</p>
+          <!-- IMAGE 7 OF 9 -->
+          <img src="images/gear-suit.jpg" width="165" height="120" alt="Competition tech suit laid out before a swim meet">
+          <div class="card-text">
+            <h3>Competition Tech Suit</h3>
+            <p>[EDIT: Write 2 sentences about your championship tech suit and how you save it for major meets.]</p>
+          </div>
         </div>
 
         <div class="card">
-          <!-- IMAGE 7 OF 7: Update src/width/height on Line 304 -->
-          <img src="images/gear-training.jpg" width="340" height="220" alt="Kickboard, pull buoy, and hand paddles on the pool deck">
-          <h3>Training Equipment</h3>
-          <p>[EDIT LINE 306: Write 2 sentences about the paddles, pull buoy, or fins you use during daily practices.]</p>
+          <!-- IMAGE 8 OF 9 -->
+          <img src="images/gear-paddles.jpg" width="165" height="120" alt="Hand paddles and pull buoy on the pool deck">
+          <div class="card-text">
+            <h3>Paddles &amp; Pull Buoy</h3>
+            <p>[EDIT: Write 2 sentences about how hand paddles and a pull buoy help build upper-body catch strength and stroke technique.]</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <!-- IMAGE 9 OF 9 -->
+          <img src="images/gear-fins.jpg" width="165" height="120" alt="Kickboard and short-blade training fins">
+          <div class="card-text">
+            <h3>Kickboard &amp; Fins</h3>
+            <p>[EDIT: Write 2 sentences about using a kickboard and short-blade fins to build underwater dolphin kick endurance.]</p>
+          </div>
         </div>
 
       </div>
@@ -359,8 +448,8 @@
     <div class="container">
       <p>
         &copy; 2026 Charlotte Wong &bull; GBDA 228 &bull; 
-        <a href="https://www.swimming.ca" target="_blank">Swimming Canada</a> &bull; 
-        <a href="mailto:c94wong@uwaterloo.ca">c94wong@uwaterloo.ca</a>
+        <a href="https://www.swimming.ca" target="_blank" rel="noopener noreferrer">Swimming Canada</a> &bull; 
+        Contact: <a href="mailto:c94wong@uwaterloo.ca">c94wong@uwaterloo.ca</a>
       </p>
     </div>
   </footer>
