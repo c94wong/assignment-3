@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
   <head>
     <meta charset="UTF-8">
     <title>Charlotte Wong | Competitive Swimming</title>
@@ -8,23 +8,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 
-    <!--
-  AI Assistance Note: 
-  -->
 
     <style>
-      /* 1. Reset & Base Typography */
-      * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
-
-      html {
-        scroll-behavior: smooth;
-      }
-
+      /* 1. Base Typography and Page Styling */
       body {
+        margin: 0;
         font-family: 'Inter', Arial, Helvetica, sans-serif;
         color: #334155;
         line-height: 1.55;
@@ -62,26 +50,24 @@
         font-size: 0.95rem;
       }
 
-      /* 2. Centered 1200px Container (Locks all sections to the exact same left/right edges) */
+      /* 2. Centered 1200px Container */
       .container {
         width: 1200px;
         margin: 0 auto;
       }
 
-      /* 3. Compact Alternating Full-Width Sections (Prevents background overflow) */
+      /* 3. Alternating Section Backgrounds */
       .section-white {
         background-color: #ffffff;
         padding: 48px 0;
-        overflow: hidden;
       }
 
       .section-gray {
         background-color: #f4f7fa;
         padding: 48px 0;
-        overflow: hidden;
       }
 
-      /* 4. Required Link States (:link, :visited, :hover, :active) */
+      /* 4. Required Link States */
       a:link {
         color: #0284c7;
         text-decoration: none;
@@ -108,8 +94,8 @@
       }
 
       .nav-bar {
-        display: flex;
-        justify-content: space-between;
+        display: grid;
+        grid-template-columns: 1fr auto;
         align-items: center;
       }
 
@@ -123,9 +109,15 @@
 
       .nav-links {
         list-style: none;
-        display: flex;
-        gap: 28px;
+        text-align: right;
         font-weight: 600;
+        margin: 0;
+        padding: 0;
+      }
+
+      .nav-links li {
+        display: inline-block;
+        margin-left: 28px;
       }
 
       nav a:link,
@@ -137,41 +129,39 @@
         color: #38bdf8;
       }
 
-      /* 6. Aligned CSS Grids (Span the exact 1200px container width) */
+      /* 6. Main Page Layouts Using CSS Grid */
       .grid-hero {
         display: grid;
-        grid-template-columns: 2fr 1fr;
-        gap: 32px;
+        grid-template-columns: 65% 30%;
+        gap: 5%;
         align-items: center;
       }
 
-      /* 2x2 Grid for both The Four Strokes and Swim Bag Essentials */
       .grid-2x2 {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 20px;
+        grid-template-columns: 48% 48%;
+        column-gap: 4%;
+        row-gap: 20px;
       }
 
-      /* 7. Compact Horizontal Cards & Controlled Image Heights */
+      /* 7. Horizontal Cards */
       .card {
         background-color: #ffffff;
         border: 1px solid #cbd5e1;
         border-radius: 8px;
         padding: 16px;
-        box-shadow: 0 3px 10px rgba(11, 31, 58, 0.05);
-        display: flex;
-        gap: 16px;
+        display: grid;
+        grid-template-columns: 30% 65%;
+        gap: 5%;
         align-items: center;
       }
 
       .card img {
-        width: 165px;
-        height: 120px;
-        object-fit: cover;
-        flex-shrink: 0;
-        border-radius: 6px;
+        width: 100%;
+        height: auto;
         margin-bottom: 0;
         background-color: #e2e8f0;
+        border-radius: 6px;
       }
 
       .card-text p {
@@ -183,21 +173,18 @@
       .grid-hero img {
         display: block;
         width: 100%;
-        height: 290px;
-        object-fit: cover;
-        border-radius: 8px;
+        height: auto;
         background-color: #e2e8f0;
+        border-radius: 8px;
       }
 
-      /* 8. Compact Personal Bests Table */
+      /* 8. Personal Bests Table */
       table {
         width: 100%;
         border-collapse: collapse;
         background-color: #ffffff;
-        border-radius: 8px;
-        overflow: hidden;
-        box-shadow: 0 3px 10px rgba(11, 31, 58, 0.05);
         font-size: 0.92rem;
+        border-radius: 8px;
       }
 
       th,
@@ -218,7 +205,7 @@
         background-color: #f8fafc;
       }
 
-      /* 9. Footer (Clear separation below Section 4) */
+      /* 9. Footer */
       footer {
         background-color: #0b1f3a;
         color: #ffffff;
@@ -226,7 +213,6 @@
         text-align: center;
         font-size: 0.95rem;
         border-top: 3px solid #0284c7;
-        clear: both;
       }
 
       footer p {
@@ -244,6 +230,7 @@
         text-decoration: underline;
       }
     </style>
+
   </head>
   <body>
 
@@ -446,17 +433,20 @@
       </div>
     </section>
 
+
     <!-- Footer -->
     <footer>
       <div class="container">
         <p>
           &copy; 2026 Charlotte Wong &bull;
-          <a href="https://www.swimming.ca" target="_blank" rel="noopener noreferrer">Swimming Canada</a> &bull;
-          <a href="https://www.gomotionapp.com/team/canducks/page/home" target="_blank" rel="noopener noreferrer">Aurora Ducks Swimming</a> &bull;
-          Contact: <a href="mailto:c94wong@uwaterloo.ca">c94wong@uwaterloo.ca</a>
+          <a href="https://www.swimming.ca">Swimming Canada</a> &bull;
+          <a href="https://www.gomotionapp.com/team/canducks/page/home">Aurora Ducks Swimming</a> &bull;
+          Contact:
+          <a href="mailto:c94wong@uwaterloo.ca">c94wong@uwaterloo.ca</a>
         </p>
       </div>
     </footer>
+
 
   </body>
 </html>
