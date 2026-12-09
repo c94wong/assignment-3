@@ -4,13 +4,10 @@
     <meta charset="UTF-8">
     <title>Charlotte Wong | Competitive Swimming</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 
 
     <style>
-      /* 1. Base Typography and Page Styling */
       body {
         margin: 0;
         font-family: 'Inter', Arial, Helvetica, sans-serif;
@@ -26,6 +23,7 @@
         color: #0b1f3a;
       }
 
+      /* AI-assisted: used rem instead of em/px for scalable root-relative sizing */
       h1 {
         font-size: 2.35rem;
         line-height: 1.2;
@@ -50,13 +48,11 @@
         font-size: 0.95rem;
       }
 
-      /* 2. Centered 1200px Container */
       .container {
-        width: 1200px;
+        max-width: 1200px;
         margin: 0 auto;
       }
 
-      /* 3. Alternating Section Backgrounds */
       .section-white {
         background-color: #ffffff;
         padding: 48px 0;
@@ -67,7 +63,6 @@
         padding: 48px 0;
       }
 
-      /* 4. Required Link States */
       a:link {
         color: #0284c7;
         text-decoration: none;
@@ -86,13 +81,13 @@
         color: #f59e0b;
       }
 
-      /* 5. Top Navigation Bar */
       nav {
         background-color: #0b1f3a;
         padding: 16px 0;
         border-bottom: 3px solid #0284c7;
       }
 
+      /* AI-assisted: 1fr auto grid tracks and vertical alignment beyond basic course grid */
       .nav-bar {
         display: grid;
         grid-template-columns: 1fr auto;
@@ -129,7 +124,7 @@
         color: #38bdf8;
       }
 
-      /* 6. Main Page Layouts Using CSS Grid */
+      /* AI-assisted: uneven column split (65% 30%) and percentage gap */
       .grid-hero {
         display: grid;
         grid-template-columns: 65% 30%;
@@ -137,6 +132,7 @@
         align-items: center;
       }
 
+      /* AI-assisted: separate column-gap and row-gap */
       .grid-2x2 {
         display: grid;
         grid-template-columns: 48% 48%;
@@ -144,7 +140,7 @@
         row-gap: 20px;
       }
 
-      /* 7. Horizontal Cards */
+      /* AI-assisted: border-radius */
       .card {
         background-color: #ffffff;
         border: 1px solid #cbd5e1;
@@ -178,13 +174,11 @@
         border-radius: 8px;
       }
 
-      /* 8. Personal Bests Table */
       table {
         width: 100%;
         border-collapse: collapse;
         background-color: #ffffff;
         font-size: 0.92rem;
-        border-radius: 8px;
       }
 
       th,
@@ -205,7 +199,6 @@
         background-color: #f8fafc;
       }
 
-      /* 9. Footer */
       footer {
         background-color: #0b1f3a;
         color: #ffffff;
@@ -233,8 +226,6 @@
 
   </head>
   <body>
-
-    <!-- Navigation Bar -->
     <nav>
       <div class="container nav-bar">
         <div class="site-title">Charlotte Wong Swim</div>
@@ -247,7 +238,7 @@
       </div>
     </nav>
 
-    <!-- SECTION 1: Hero & Overview -->
+    <!-- AI-assisted: used <section> wrapper and explicit width/height attributes on <img> -->
     <section id="home" class="section-white">
       <div class="container grid-hero">
         <div>
@@ -257,13 +248,13 @@
           <p>This website serves as a personal memory lane for me to look back on my past swimming experiences and accomplishments.</p>
         </div>
         <div>
-          <!-- IMAGE 1 OF 9 -->
-          <img src="me.png" width="380" height="290" alt="A picture of younger me (in purple) standing on the pool deck before a race as the Pan Am Centre">
+          <!-- AI-assisted: explicit width and height attributes on img -->
+          <img src="me.png" width="380" height="290" alt="A picture of younger me (in purple) standing on the pool deck before a race at the Pan Am Centre">
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: The Four Strokes (2x2 Grid) -->
+    <!-- The Four Strokes -->
     <section id="strokes" class="section-gray">
       <div class="container">
         <h2>The Four Strokes</h2>
@@ -271,7 +262,6 @@
         <div class="grid-2x2">
 
           <div class="card">
-            <!-- IMAGE 2 OF 9 -->
             <img src="butterfly.jpeg" width="165" height="120" alt="Back view of a swimmer mid-stroke butterfly">
             <div class="card-text">
               <h3>Butterfly</h3>
@@ -280,7 +270,6 @@
           </div>
 
           <div class="card">
-            <!-- IMAGE 3 OF 9 -->
             <img src="backstroke.webp" width="165" height="120" alt="Top view of swimmer mid-stroke backstroke">
             <div class="card-text">
               <h3>Backstroke</h3>
@@ -289,7 +278,6 @@
           </div>
 
           <div class="card">
-            <!-- IMAGE 4 OF 9 -->
             <img src="breaststroke.jpg" width="165" height="120" alt="Front view of swimmer breathing during breaststroke">
             <div class="card-text">
               <h3>Breaststroke</h3>
@@ -298,7 +286,6 @@
           </div>
 
           <div class="card">
-            <!-- IMAGE 5 OF 9 -->
             <img src="freestyle.webp" width="165" height="120" alt="Underwater view of swimmer competing in freestyle">
             <div class="card-text">
               <h3>Freestyle</h3>
@@ -310,7 +297,7 @@
       </div>
     </section>
 
-    <!-- SECTION 3: Personal Bests Table -->
+    <!-- Personal Bests Table -->
     <section id="times" class="section-white">
       <div class="container">
         <h2>Personal Bests</h2>
@@ -387,14 +374,13 @@
       </div>
     </section>
 
-    <!-- SECTION 4: Swim Bag Essentials (Compact 2x2 Grid) -->
+    <!-- Swim Bag Essentials -->
     <section id="gear" class="section-gray">
       <div class="container">
         <h2>Swim Bag Essentials</h2>
         <div class="grid-2x2">
 
           <div class="card">
-            <!-- IMAGE 6 OF 9 -->
             <img src="goggle-cap.jpg" width="165" height="120" alt="Swim cap and goggles on the pool deck">
             <div class="card-text">
               <h3>Goggles &amp; Swim Cap</h3>
@@ -403,16 +389,14 @@
           </div>
 
           <div class="card">
-            <!-- IMAGE 7 OF 9 -->
-            <img src="racing-suit.jpg" width="165" height="120" alt="Swimer wearing racing suit">
+            <img src="racing-suit.jpg" width="165" height="120" alt="Swimmer wearing racing suit">
             <div class="card-text">
               <h3>Competition Race Suit</h3>
-              <p>I always saved my raceing suit strictly for big championship meets. They took forever to put on, but they always made a race feel extra serious.</p>
+              <p>I always saved my racing suit strictly for big championship meets. They took forever to put on, but they always made a race feel extra serious.</p>
             </div>
           </div>
 
           <div class="card">
-            <!-- IMAGE 8 OF 9 -->
             <img src="paddle-pullbuoy.webp" width="165" height="120" alt="Swim paddles and pull buoy on the pool deck">
             <div class="card-text">
               <h3>Paddles &amp; Pull Buoy</h3>
@@ -421,7 +405,6 @@
           </div>
 
           <div class="card">
-            <!-- IMAGE 9 OF 9 -->
             <img src="board-fins.jpg" width="165" height="120" alt="Kickboard and fins on the pool deck">
             <div class="card-text">
               <h3>Kickboard &amp; Fins</h3>
@@ -434,7 +417,7 @@
     </section>
 
 
-    <!-- Footer -->
+    <!-- AI-assisted: character entities (&copy;, &bull;, &amp;) and mailto: link in footer -->
     <footer>
       <div class="container">
         <p>
